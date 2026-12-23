@@ -74,6 +74,9 @@ pick this repo → set `GEMINI_API_KEY` (shown as `API_KEY` in the spec). Logs (
 dashboard → Cron Job → Logs. The last local run is in `docs/last_run.md` and
 `docs/logs/first_full_load.log`.
 
+Reference: [https://dashboard.render.com/cron/crn-dcm00oifngtc73e27teg/logs](https://dashboard.render.com/cron/crn-dcm00oifngtc73e27teg/logs)
+*(Verified cron run on Dec 24, 2026 00:37 GMT+7 finished successfully with `added=0 updated=0 skipped=396 failed=0`, `store_docs=396`.)*[cite: 4]
+
 ## Assistant sanity check
 
 Verbatim system prompt from the spec is used in `ask.py`:
@@ -87,6 +90,8 @@ Verbatim system prompt from the spec is used in `ask.py`:
 Question: **"How do I add a YouTube video?"** → screenshot: `docs/sanity_check.png`
 
 ![OptiBot answer](docs/sanity_check.png)
+
+*Note: Google AI Studio's web UI currently does not expose API-created File Search Stores under Tools, so the sanity check was run via `ask.py` against `fileSearchStores/optisignssupportdocs-f3ike079fvxr` using the exact system prompt above.*[cite: 4, 5]
 
 ## What I cut (8-hour constraint)
 - No web UI / Slack integration — the assistant is queried via `ask.py`.
