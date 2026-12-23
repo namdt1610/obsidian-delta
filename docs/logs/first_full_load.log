@@ -1,0 +1,11 @@
+2026-12-23 16:01:45,031 INFO Scraped 396 articles -> /home/namdt/projects/obsidian-delta/output/articles
+2026-12-23 16:02:01,061 INFO Store fileSearchStores/optisignssupportdocs-f3ike079fvxr holds 269 indexed documents
+2026-12-23 16:02:01,061 INFO Delta: added=127 updated=0 skipped=269 removed=0
+2026-12-23 16:02:01,062 INFO Uploading 127 new articles...
+2026-12-23 16:02:09,725 INFO added  optisigns-pro-player-advanced-features-35577511423635 (doc=fileSearchStores/optisignssupportdocs-f3ike079fvxr/documents/optisignsproplayeradvancedf-49v71m9yb0tr, ~7 chunks)
+2026-12-23 16:02:09,880 INFO added  present-or-share-your-screen-with-optisigns-and-the-aericast-add-on-14502378549907 (doc=fileSearchStores/optisignssupportdocs-f3ike079fvxr/documents/presentorshareyourscreenwit-gwq4vilbbjdu, ~3 chunks)
+2026-12-23 16:02:10,442 INFO added  tutorial-creating-schedules-and-adding-schedule-items-using-graphql-36558834998291 (doc=fileSearchStores/optisignssupportdocs-f3ike079fvxr/documents/tutorialcreatingschedulesan-02coo66ggku5, ~2 chunks)
+2026-12-23 16:02:10,900 INFO added  shapes-and-elements-42307234534547 (doc=fileSearchStores/optisignssupportdocs-f3ike079fvxr/documents/shapesandelements4230723453-7inxj1ux164j, ~8 chunks)
+2026-12-23 16:02:18,868 INFO added  how-to-set-up-and-manage-optisigns-on-amazon-firetv-and-firesticks-360016174554 (doc=fileSearchStores/optisignssupportdocs-f3ike079fvxr/documents/howtosetupandmanageoptisign-7sorxt19w7ek, ~11 chunks)
+2026-12-23 16:02:18,869 INFO added  how-to-delete-your-account-from-optisigns-4404608957075 (doc=fileSearchStores/optisignssupportdocs-f3ike079fvxr/documents/howtodeleteyouraccountfromo-ovsx6662gpqp, ~3 chunks)
+2026-12-23 16:07:05,290 INFO DONE added=127 updated=0 skipped=269 failed=0 | files_embedded=127 chunks_embedded~436 | store_docs=396

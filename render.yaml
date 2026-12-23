@@ -1,0 +1,14 @@
+# Render Cron Job blueprint — creates the daily sync job from this repo.
+# In Render dashboard: New → Blueprint → pick this repo, then set GEMINI_API_KEY.
+services:
+  - type: cron
+    name: obsidian-delta
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    schedule: "0 0 * * *" # daily at 00:00 UTC
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: FILE_SEARCH_STORE_NAME
+        value: fileSearchStores/optisignssupportdocs-f3ike079fvxr
